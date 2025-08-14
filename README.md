@@ -39,7 +39,7 @@ Abra http://localhost:3000 para ver o projeto rodando.
 
 ## 🏗 Estrutura do Projeto
 ```bash
-my-shadcn-app/
+next-tailwind-shadcn-template/
 ├─ components/
 │  ├─ ui/                  # Componentes ShadCN (Button, Card, NavigationMenu, etc.)
 │  ├─ Header.tsx           # Header personalizado com NavigationMenu
@@ -63,7 +63,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
 const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
 ```
-As fontes são aplicadas globalmente usando className no <div> principal do Home.
+As fontes são aplicadas globalmente usando className na div principal do Home.
 
 ## 🧩 ShadCN UI
 Os componentes adicionados:
@@ -92,13 +92,6 @@ npx shadcn@latest add navigation-menu
 ## 🎛 Footer
 - Footer simples com texto neutro.
 - Compatível com dark/light mode.
-
-## ⚡ Próximos Passos
-1. Adicionar mais componentes ShadCN UI como Badge, Popover, Toast.
-2. Criar layout global com Header + Main + Footer usando App Router.
-3. Adicionar dark/light mode toggle usando Tailwind + ShadCN.
-4. Criar página de exemplo para cada tipo de Card para testar interatividade.
-5. Configurar Storybook para documentar e testar os componentes.
 
 ## 🌐 Referências
 - [Next.js Documentation](https://nextjs.org/docs)
