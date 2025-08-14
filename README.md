@@ -40,16 +40,20 @@ Abra http://localhost:3000 para ver o projeto rodando.
 ## 🏗 Estrutura do Projeto
 ```bash
 next-tailwind-shadcn-template/
-├─ components/
-│  ├─ ui/                  # Componentes ShadCN (Button, Card, NavigationMenu, etc.)
-│  ├─ Header.tsx           # Header personalizado com NavigationMenu
-├─ pages/
-│  ├─ index.tsx            # Página inicial com Hero, Cards e Footer
-├─ public/
-│  ├─ next.svg             # Logo usada nos cards
-├─ styles/
-│  ├─ globals.css          # Estilos globais, cores, fontes, dark/light mode
-├─ tailwind.config.js
+├─ public/                  # Pasta de arquivos estáticos
+│  ├─ next.svg              # Imagens locais (otimizadas pelo Next.js)
+│  └─ favicon.ico
+├─ src/                     # Código-fonte do projeto
+│  ├─ components/           # Componentes compartilhados
+│  │  ├─ ui/                # Componentes do ShadCN (Button, Card, etc.)
+│  │  ├─ imageColumn.tsx    # Exemplo de componente customizado
+│  │  └─ ...
+│  ├─ pages/                # Páginas do Next.js
+│  │  ├─ index.tsx          # Página inicial (Hero, Cards, Footer)
+│  │  └─ ...
+│  ├─ styles/               # Estilos globais
+│  │  ├─ globals.css
+│  │  └─ ...
 ├─ tsconfig.json
 ├─ package.json
 └─ README.md
