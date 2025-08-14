@@ -1,3 +1,5 @@
+"use client";
+
 // External Libraries
 import Image from "next/image";
 
@@ -19,7 +21,16 @@ export default function Card(card: CardProps) {
   return (
     <SDCCard key={card.index} className="hover:shadow-lg transition-shadow duration-200">
       {card.image && (
-        <Image src={card.image} alt={card.title} width={400} height={200} className="object-cover w-full h-48" />
+        <div className="relative w-full h-48">
+          <Image
+            src={card.image}
+            alt={card.title}
+            fill
+            className="object-contain"
+            sizes="(max-width: 768px) 100vw, 400px"
+            priority={card.index === 0}
+          />
+        </div>
       )}
       <CardHeader>
         <CardTitle>{card.title}</CardTitle>
@@ -28,7 +39,9 @@ export default function Card(card: CardProps) {
         <CardDescription>{card.description}</CardDescription>
       </CardContent>
       <CardFooter>
-        <Button variant="secondary" size="sm">Saiba Mais</Button>
+        <Button variant="secondary" size="sm" onClick={() => console.log('Secondary button was pressed!')}>
+          Saiba Mais
+        </Button>
       </CardFooter>
     </SDCCard>
   )
