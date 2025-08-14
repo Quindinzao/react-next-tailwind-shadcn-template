@@ -1,40 +1,109 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Next.js + Tailwind + ShadCN UI Template
 
-## Getting Started
+Este é um **template inicial de projeto** feito com Next.js, Tailwind CSS e ShadCN UI, pronto para servir como base para novos projetos. Ele inclui dark/light mode, fontes personalizadas, header com menu, cards interativos e botões estilizados.
 
-First, run the development server:
+---
+
+## 📦 Tecnologias Utilizadas
+
+- [Next.js](https://nextjs.org/) (App Router + TypeScript)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [ShadCN UI](https://ui.shadcn.com/)
+- [Google Fonts](https://fonts.google.com/) - Geist e Geist Mono
+- Imagens locais usando `next/image`
+
+---
+
+## ⚡ Instalação
+
+1. Clone o repositório:
+
+```bash
+git clone <seu-repositorio>
+cd <nome-do-projeto>
+```
+2. Instale as dependências:
+```bash
+npm install
+# ou
+yarn
+````
+3. Rode o projeto em modo desenvolvimento:
 
 ```bash
 npm run dev
-# or
+# ou
 yarn dev
-# or
-pnpm dev
-# or
-bun dev
+```
+Abra http://localhost:3000 para ver o projeto rodando.
+
+## 🏗 Estrutura do Projeto
+```bash
+my-shadcn-app/
+├─ components/
+│  ├─ ui/                  # Componentes ShadCN (Button, Card, NavigationMenu, etc.)
+│  ├─ Header.tsx           # Header personalizado com NavigationMenu
+├─ pages/
+│  ├─ index.tsx            # Página inicial com Hero, Cards e Footer
+├─ public/
+│  ├─ next.svg             # Logo usada nos cards
+├─ styles/
+│  ├─ globals.css          # Estilos globais, cores, fontes, dark/light mode
+├─ tailwind.config.js
+├─ tsconfig.json
+├─ package.json
+└─ README.md
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🎨 Configuração de Fontes
+Foram adicionadas fontes do Google Fonts:
+```bash
+import { Geist, Geist_Mono } from "next/font/google";
 
-You can start editing the page by modifying `pages/index.tsx`. The page auto-updates as you edit the file.
+const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
+const geistMono = Geist_Mono({ variable: "--font-geist-mono", subsets: ["latin"] });
+```
+As fontes são aplicadas globalmente usando className no <div> principal do Home.
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.ts`.
+## 🧩 ShadCN UI
+Os componentes adicionados:
+```bash
+npx shadcn@latest add button
+npx shadcn@latest add card
+npx shadcn@latest add navigation-menu
+```
+- Button: usado no Hero e nos Cards.
+- Card: usado para exibir cards com título, descrição, imagem e botão.
+- NavigationMenu: usado no Header para criar um menu dropdown simples.
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+## 🖼 Tela de Cards
+- Cards são exibidos em grid responsivo: 1 coluna em mobile, 2 em tablets, 3 em desktops.
+- Cada Card contém:
+  - Imagem (next/image)
+  - CardHeader com título
+  - CardContent com descrição
+  - CardFooter com botão secundário
+  - Cards possuem efeito hover (shadow, scale) para destaque.
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🟢 Header
+- NavigationMenu com links Home, Sobre e Contato.
+- Responsivo e pronto para dark/light mode.
 
-## Learn More
+## 🎛 Footer
+- Footer simples com texto neutro.
+- Compatível com dark/light mode.
 
-To learn more about Next.js, take a look at the following resources:
+## ⚡ Próximos Passos
+1. Adicionar mais componentes ShadCN UI como Badge, Popover, Toast.
+2. Criar layout global com Header + Main + Footer usando App Router.
+3. Adicionar dark/light mode toggle usando Tailwind + ShadCN.
+4. Criar página de exemplo para cada tipo de Card para testar interatividade.
+5. Configurar Storybook para documentar e testar os componentes.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+## 🌐 Referências
+- [Next.js Documentation](https://nextjs.org/docs)
+- [Tailwind CSS Documentation](https://tailwindcss.com/docs/installation/using-vite)
+- [ShadCN UI](https://ui.shadcn.com)
+- [Next.js Google Fonts](https://nextjs.org/docs/pages/getting-started/fonts)
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+### Feito com ❤️ usando Next.js, Tailwind e ShadCN UI.
