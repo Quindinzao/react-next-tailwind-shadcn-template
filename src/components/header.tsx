@@ -1,3 +1,4 @@
+/* eslint-disable @next/next/no-html-link-for-pages */
 // Components/UI
 import {
   NavigationMenu,
@@ -16,9 +17,8 @@ export default function Header() {
           <NavigationMenuItem>
             <NavigationMenuTrigger className="cursor-pointer">Menu</NavigationMenuTrigger>
             <NavigationMenuContent className="flex flex-col p-4 space-y-2 cursor-pointer">
-              <a href="#">Home</a>
-              <a href="#">Sobre</a>
-              <a href="#">Contato</a>
+              <a href="/">Home</a>
+              <a href="/showcase">Vitrine</a>
             </NavigationMenuContent>
           </NavigationMenuItem>
         </NavigationMenuList>
