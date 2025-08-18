@@ -1,6 +1,4 @@
-interface TitleProps {
-  title: string;
-}
+import { TitleProps } from "@/interfaces/TitleProps";
 
 export default function Title(props: TitleProps) { 
   return (
